@@ -1,5 +1,3 @@
-##### Windows 11
-
 [Sample usage][windows-11-sample-usage]
 
 - [Windows 11 **Latest**][windows-11-latest-box]

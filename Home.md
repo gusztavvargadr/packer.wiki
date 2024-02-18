@@ -1,5 +1,3 @@
-# Packer samples
-
 [Overview] | [Usage] | [Contributing] | [Resources]  
 
 This folder contains [Packer] samples for creating Windows and Ubuntu images in various development scenarios.
@@ -8,46 +6,63 @@ This folder contains [Packer] samples for creating Windows and Ubuntu images in 
 
 [Operating systems] | [Hosting] | [Development]  
 
-This section lists the available images per category.
+This section describes the details of the available images.
 
 [Overview]: #overview
 
 ### Operating systems
 
-[Windows Server](./windows-server/README.md)  
-[Windows 11](./windows-11/README.md)  
-[Windows 10](./windows-10/README.md)  
+[Windows Server]  
+[Windows 11]  
+[Windows 10]  
 
-[Ubuntu Server](./ubuntu-server/README.md)  
-[Ubuntu Desktop](./ubuntu-desktop/README.md)  
+[Ubuntu Server]  
+[Ubuntu Desktop]  
 
 [Operating systems]: #operating-systems
 
-[Windows Server]: /wiki/Windows-Server/
+[Windows Server]: ./Windows-Server
+[Windows 11]: ./Windows-11
+[Windows 10]: ./Windows-10
+
+[Ubuntu Server]: ./Ubuntu-Server
+[Ubuntu Desktop]: ./Ubuntu-Desktop
 
 ### Hosting
 
-[Docker Windows](./docker-windows/README.md)  
-[Docker Linux](./docker-linux/README.md)  
+[Docker Windows]  
+[Docker Linux]  
 
-[IIS](./iis/README.md)  
+[IIS]  
 
-[SQL Server](./sql-server/README.md)  
+[SQL Server]  
 
 [Hosting]: #hosting
 
+[Docker Windows]: ./Docker-Windows
+[Docker Linux]: ./Docker-Linux
+
+[IIS]: ./IIS
+
+[SQL Server]: ./SQL-Server
+
 ### Development
 
-[Visual Studio](./visual-studio/README.md)  
+[Visual Studio]  
 
-[Test Kitchen Windows](./kitchen-windows/README.md)  
-[Test Kitchen Ubuntu](./kitchen-ubuntu/README.md)  
+[Kitchen Windows]  
+[Kitchen Ubuntu](./kitchen-ubuntu/README.md)  
 
 [Development]: #development
 
+[Visual Studio]: ./Visual-Studio
+
+[Kitchen Windows]: ./Kitchen-Windows
+[Kitchen Ubuntu]: ./Kitchen-Ubuntu
+
 ## Usage
 
-This section describes using the images with various tools.
+This section describes the details of using the images.
 
 [Usage]: #usage
 
@@ -61,7 +76,7 @@ getting started
 
 ## Contributing
 
-This section describes the details of building the images using [Packer].
+This section describes the details of building the images.
 
 [Contributing]: #contributing
 
@@ -291,6 +306,8 @@ $ dotnet cake --target=clean
 The virtual machine images and [Vagrant] boxes are built for [Hyper-V], [VirtualBox] and [VMware], and are provisioned using [Chef].
 
 -->
+
+## Resources
 
 [Resources]: #resources
 
