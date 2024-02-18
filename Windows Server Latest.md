@@ -1,5 +1,3 @@
-# Packer samples for Windows Server Latest
-
 This document describes the details of the **Windows Server Latest** image.
 
 ## Overview

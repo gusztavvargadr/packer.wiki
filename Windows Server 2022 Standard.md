@@ -1,5 +1,3 @@
-# Packer samples for Windows Server 2022 Standard
-
 This document describes the details of the **Windows Server 2022 Standard** image.
 
 ## Overview

@@ -1,5 +1,3 @@
-# Packer samples for Windows Server
-
 This document lists the available [Windows Server] images.
 
 - [Windows Server **Latest**][windows-server-latest]
