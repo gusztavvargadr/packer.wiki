@@ -1,6 +1,6 @@
 # Packer samples for Windows Server
 
-This document describes the [Packer] samples for creating [Windows Server] images.
+This document lists the available [Windows Server] images.
 
 - [Windows Server **Latest**][windows-server-latest]
 - [Windows Server **Latest Core**][windows-server-latest-core]
@@ -11,20 +11,12 @@ This document describes the [Packer] samples for creating [Windows Server] image
 - [Windows Server **Insider Preview Standard**][windows-server-insider-preview-standard]
 - [Windows Server **Insider Preview Standard Core**][windows-server-insider-preview-standard-core]
 
-[Packer]:  https://packer.io
 [Windows Server]:  https://packer.io
 
-## Windows Server Latest
+[windows-server-latest]: ./Windows%20Server%20Latest.md
+[windows-server-2022-standard]: ./Windows%20Server%202022%20Standard.md
 
-Alias of [Windows Server 2022 Standard][windows-server-2022-standard].
-
-### Resources
-
-[Vagrant box][windows-server-latest-box] | []
-
-[windows-server-latest]: #windows-server-latest
-[windows-server-latest-box]: https://app.vagrantup.com/gusztavvargadr/boxes/windows-server
-
+<!--
 ## Windows Server Latest Core
 
 Alias of [Windows Server 2022 Standard Core][windows-server-2022-standard-core].
@@ -44,7 +36,6 @@ Windows Server 2022 Standard Evaluation
 
 [Vagrant box][windows-server-2022-standard-box]
 
-[windows-server-2022-standard]: #windows-server-2022-standard
 [windows-server-2022-standard-box]: https://app.vagrantup.com/gusztavvargadr/boxes/windows-server-2022-standard
 
 ## Windows Server 2022 Standard Core
@@ -101,3 +92,5 @@ Windows Server Insider Preview Standard Core
 
 [windows-server-insider-preview-standard-core]: #windows-server-insider-preview-standard
 [windows-server-insider-preview-standard-core-box]: https://app.vagrantup.com/gusztavvargadr/boxes/windows-server-insider-preview-standard-core
+
+-->
