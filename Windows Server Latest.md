@@ -6,7 +6,7 @@ Alias of [Windows Server 2022 Standard].
 
 [Windows Server 2022 Standard]: ./Windows%20Server%202022%20Standard.md
 
-### Resources
+## Resources
 
 [Vagrant box]
 

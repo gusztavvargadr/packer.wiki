@@ -4,7 +4,7 @@ This document describes the details of the **Windows Server 2022 Standard** imag
 
 Windows Server 2022 Standard Evaluation
 
-### Resources
+## Resources
 
 [Vagrant box]
 

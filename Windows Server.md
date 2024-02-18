@@ -11,8 +11,8 @@ This document lists the available [Windows Server] images.
 
 [Windows Server]:  https://packer.io
 
-[windows-server-latest]: ./Windows%20Server%20Latest
-[windows-server-2022-standard]: ./Windows%20Server%202022%20Standard
+[windows-server-latest]: ./Windows-Server-Latest
+[windows-server-2022-standard]: ./Windows-Server-2022-Standard
 
 <!--
 ## Windows Server Latest Core
