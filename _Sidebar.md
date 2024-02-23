@@ -2,7 +2,7 @@ Packer templates for creating Windows and Ubuntu images
 
 - [Home](./Home)  
   - [Overview](./Home#overview)
-  - [Usage](./Home##usage)
+  - [Usage](./Home#usage)
   - [Contributing](./Home/#contributing)
   - [Resources](./Home/#resources)
 - [Samples](https://github.com/gusztavvargadr/packer/tree/master/samples)
