@@ -1,12 +1,14 @@
 [Overview] | [Usage] | [Contributing] | [Resources]  
 
-This folder contains [Packer] samples for creating Windows and Ubuntu images in various development scenarios.
+This wiki describes the details of the [Packer] templates and machine images provided by the related [repository].
+
+[Repository]: https://github.com/gusztavvargadr/packer
 
 ## Overview
 
 [Operating systems] | [Hosting] | [Development]  
 
-This section describes the details of the available images.
+See the following links for more details on the available image categatories.
 
 [Overview]: #overview
 
@@ -51,7 +53,7 @@ This section describes the details of the available images.
 [Visual Studio]  
 
 [Kitchen Windows]  
-[Kitchen Ubuntu](./kitchen-ubuntu/README.md)  
+[Kitchen Ubuntu]  
 
 [Development]: #development
 
@@ -62,7 +64,7 @@ This section describes the details of the available images.
 
 ## Usage
 
-This section describes the details of using the images.
+Follow the steps below to use the images.
 
 [Usage]: #usage
 
@@ -76,7 +78,7 @@ getting started
 
 ## Contributing
 
-This section describes the details of building the images.
+Follow the steps below to build the images.
 
 [Contributing]: #contributing
 
@@ -311,12 +313,16 @@ The virtual machine images and [Vagrant] boxes are built for [Hyper-V], [Virtual
 
 [Resources]: #resources
 
-<!--
--->
+- [Packer]
+- [Vagrant]
+- [Hyper-V]
+- [VirtualBox]
+- [VMware]
+- [Chef]
 
-[Packer]: https://packer.io
-[Vagrant]: https://vagrantup.com
-[Hyper-V]: https://en.wikipedia.org/wiki/Hyper-V
-[VirtualBox]: https://virtualbox.org
+[Packer]: https://www.packer.io
+[Vagrant]: https://www.vagrantup.com
+[Hyper-V]: https://learn.microsoft.com/en-us/virtualization/
+[VirtualBox]: https://www.virtualbox.org
 [VMware]: https://www.vmware.com/products/workstation-pro.html
-[Chef]: https://chef.io
+[Chef]: https://www.chef.io

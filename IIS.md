@@ -6,7 +6,7 @@
 
 [IIS]: #iis
 
-[iis-sample-usage]:
+[iis-sample-usage]: ./samples/iis/
 
 [iis-latest-box]: https://app.vagrantup.com/gusztavvargadr/boxes/iis/
 [iis-windows-server-box]: https://app.vagrantup.com/gusztavvargadr/boxes/iis-windows-server/
