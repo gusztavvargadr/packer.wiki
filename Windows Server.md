@@ -1,4 +1,4 @@
-See the following links for more details on the available [Windows Server] images.
+See the following links for more details on the available [Windows Server][windows-server] images.
 
 - [Windows Server **Latest**][windows-server-latest]
 - [Windows Server **Latest Core**][windows-server-latest-core]
@@ -9,7 +9,7 @@ See the following links for more details on the available [Windows Server] image
 - [Windows Server **Insider Preview Standard**][windows-server-insider-preview-standard]
 - [Windows Server **Insider Preview Standard Core**][windows-server-insider-preview-standard-core]
 
-[Windows Server]: https://github.com/gusztavvargadr/packer/tree/master/samples/windows-server
+[windows-server]: https://github.com/gusztavvargadr/packer/tree/master/samples/windows-server
 
 [windows-server-latest]: ./Windows-Server-Latest
 [windows-server-latest-core]: ./Windows-Server-Latest-Core

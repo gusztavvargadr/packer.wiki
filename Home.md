@@ -8,7 +8,7 @@ This wiki describes the details of the [Packer] templates and machine images pro
 
 [Operating systems] | [Hosting] | [Development]  
 
-See the following links for more details on the available image categatories.
+See the links below for the details of the available images.
 
 [Overview]: #overview
 
@@ -64,7 +64,7 @@ See the following links for more details on the available image categatories.
 
 ## Usage
 
-Follow the steps below to use the images.
+See the steps below for the details of using the images.
 
 [Usage]: #usage
 
@@ -74,11 +74,14 @@ getting started
 
 ### Native
 ### Vagrant
+
+vagrant repo
+workstations repo
 -->
 
 ## Contributing
 
-Follow the steps below to build the images.
+See the steps below for the details of building the images.
 
 [Contributing]: #contributing
 
