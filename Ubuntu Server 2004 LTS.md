@@ -1,4 +1,4 @@
-This document describes the details of the **Ubuntu Server 20.04 LTS** image.
+This document describes the details of the `Ubuntu Server 20.04 LTS` image.
 
 ## Overview
 

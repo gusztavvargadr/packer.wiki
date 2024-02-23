@@ -1,4 +1,4 @@
-This document describes the details of the **Ubuntu Server 22.04 LTS** image.
+This document describes the details of the `Ubuntu Server 22.04 LTS` image.
 
 ## Overview
 

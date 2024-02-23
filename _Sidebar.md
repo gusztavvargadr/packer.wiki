@@ -1,3 +1,20 @@
-Test sidebar
+Packer templates for creating Windows and Ubuntu images
 
-[Home](./Home)
+- [Home](./Home)  
+  - [Overview](./Home#overview)
+  - [Usage](./Home##usage)
+  - [Contributing](./Home/#contributing)
+  - [Resources](./Home/#resources)
+- [Samples](https://github.com/gusztavvargadr/packer/tree/master/samples)
+  - [Windows Server](./Windows-Server)
+  - [Windows 11](./Windows-11)
+  - [Windows 10](./Windows-10)
+  - [Ubuntu Server](./Ubuntu-Server)
+  - [Ubuntu Desktop](./Ubuntu-Desktop)
+  - [Docker Windows](./Docker-Windows)
+  - [Docker Linux](./Docker-Linux)
+  - [IIS](./IIS)
+  - [SQL Server](./SQL-Server)
+  - [Visual Studio](./Visual-Studio)
+  - [Kitchen Windows](./Kitchen-Windows)
+  - [Kitchen Ubuntu](./Kitchen-Ubuntu)

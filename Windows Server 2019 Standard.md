@@ -1,4 +1,4 @@
-This document describes the details of the **Windows Server 2019 Standard** image.
+This document describes the details of the `Windows Server 2019 Standard` image.
 
 ## Overview
 
