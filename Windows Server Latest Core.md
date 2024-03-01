@@ -4,7 +4,7 @@ This document describes the details of the `Windows Server Latest Core` image.
 
 [Vagrant box]  
 
-Alias of [Windows Server 2022 Standard Core][Alias].
+This image is an alias of [Windows Server 2022 Standard Core][Alias].
 
 [Vagrant box]: https://app.vagrantup.com/gusztavvargadr/boxes/windows-server-core
 [Alias]: ./Windows-Server-2022-Standard-Core

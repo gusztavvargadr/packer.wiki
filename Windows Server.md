@@ -1,4 +1,4 @@
-See the following links for more details on the available [Windows Server] images.
+See the links below for the details of the available [Windows Server] images.
 
 - [Windows Server Latest]
 - [Windows Server Latest Core]
