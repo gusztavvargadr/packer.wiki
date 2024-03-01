@@ -1,4 +1,4 @@
-See the following links for more details on the available [Ubuntu Server] images.
+See the links below for the details of the available [Ubuntu Server] images.
 
 - [Ubuntu Server Latest]
 - [Ubuntu Server 22.04 LTS]
