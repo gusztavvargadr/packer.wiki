@@ -18,4 +18,4 @@ This image has the following configuration:
 
 This version has the following configuration:
 
-- [Ubuntu Server 20.04 LTS 2004.0.2402](./Ubuntu-Server-2904-LTS#200402402)
+- [Ubuntu Server 20.04 LTS 2004.0.2402](./Ubuntu-Server-2004-LTS#200402402)
