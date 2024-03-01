@@ -1,4 +1,4 @@
-See the following links for more details on the available [Windows 11] images.
+See the links below for the details of the available [Windows 11] images.
 
 - [Windows 11 Latest]
 - [Windows 11 Version 23H2 Enterprise]
