@@ -1,4 +1,4 @@
-This document describes the details of the `Ubuntu Desktop 22.04 LTS` image.
+See the description below for the details of the `Ubuntu Desktop 22.04 LTS` image.
 
 ## Overview
 
@@ -18,4 +18,4 @@ This image has the following configuration:
 
 This version has the following configuration:
 
-- [Ubuntu Server 22.04 LTS 2204.0.2402](./Ubuntu-Server-2204-LTS#220402402)
+- [Ubuntu Server 22.04 LTS 2204.0.2402](./Ubuntu-Server-2204-LTS#220402402) base image

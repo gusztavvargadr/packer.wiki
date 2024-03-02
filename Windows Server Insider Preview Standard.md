@@ -1,4 +1,4 @@
-This document describes the details of the `Windows Server Insider Preview Standard` image.
+See the description below for the details of the `Windows Server Insider Preview Standard` image.
 
 ## Overview
 

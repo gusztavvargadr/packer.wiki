@@ -1,4 +1,4 @@
-This document describes the details of the `Windows Server 2019 Standard Core` image.
+See the description below for the details of the `Windows Server 2019 Standard Core` image.
 
 ## Overview
 

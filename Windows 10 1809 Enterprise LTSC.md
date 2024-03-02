@@ -1,4 +1,4 @@
-This document describes the details of the `Windows 10 Version 1809 Enterprise LTSC` image.
+See the description below for the details of the `Windows 10 Version 1809 Enterprise LTSC` image.
 
 ## Overview
 

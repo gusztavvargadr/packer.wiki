@@ -1,4 +1,4 @@
-This document describes the details of the `Windows 11 Insider Preview Enterprise` image.
+See the description below for the details of the `Windows 11 Insider Preview Enterprise` image.
 
 ## Overview
 

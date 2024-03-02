@@ -1,4 +1,4 @@
-This document describes the details of the `Ubuntu Server Latest` image.
+See the description below for the details of the `Ubuntu Server Latest` image.
 
 ## Overview
 
