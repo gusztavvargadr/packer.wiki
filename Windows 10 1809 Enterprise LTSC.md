@@ -6,7 +6,7 @@ See the description below for the details of the `Windows 10 Version 1809 Enterp
 
 This image has the following configuration:
 
-- `Windows 10 Version 1809 Enterprise LTSC Evaluation`
+- `Windows 10 Version 1809 Enterprise LTSC` Evaluation
 - User `vagrant` with password `vagrant`
 - OpenSSH Server and WinRM
 - Windows Updates disabled

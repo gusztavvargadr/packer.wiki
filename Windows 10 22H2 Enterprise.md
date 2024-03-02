@@ -6,7 +6,7 @@ See the description below for the details of the `Windows 10 Version 22H2 Enterp
 
 This image has the following configuration:
 
-- `Windows 10 Version 22H2 Enterprise Evaluation`
+- `Windows 10 Version 22H2 Enterprise` Evaluation
 - User `vagrant` with password `vagrant`
 - OpenSSH Server and WinRM
 - Windows Updates disabled

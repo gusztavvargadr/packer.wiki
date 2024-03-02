@@ -6,7 +6,7 @@ See the description below for the details of the `Windows 11 Version 23H2 Enterp
 
 This image has the following configuration:
 
-- `Windows 11 Version 23H2 Enterprise Evaluation`
+- `Windows 11 Version 23H2 Enterprise` Evaluation
 - User `vagrant` with password `vagrant`
 - OpenSSH Server and WinRM
 - Windows Updates disabled
