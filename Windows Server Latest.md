@@ -4,6 +4,6 @@ See the description below for the details of the `Windows Server Latest` image.
 
 [Vagrant box]  
 
-This image is an alias of [Windows Server `2022 Standard`](./Windows-Server-2022-Standard).
+This image is an alias of [Windows Server **2022 Standard**](./Windows-Server-2022-Standard).
 
 [Vagrant box]: https://app.vagrantup.com/gusztavvargadr/boxes/windows-server
