@@ -1,11 +1,11 @@
-[Sample usage][docker-windows-sample-usage]
+See the links below for the details of the available [Docker Windows] images.
 
-- [Docker Windows **Latest**][docker-windows-latest-box]
-- [Docker **Community** on **Windows Server**][docker-community-windows-server-box]
-- [Docker **Community** on **Windows Server Core**][docker-community-windows-server-core-box]
+- [Docker Windows Latest]
+- [Docker Community on Windows Server]
+- [Docker Community on Windows Server Core]
 
-[docker-windows-sample-usage]: ./samples/docker-windows/
+[Docker Windows]: https://github.com/gusztavvargadr/packer/tree/master/samples/docker-windows
 
-[docker-windows-latest-box]: https://app.vagrantup.com/gusztavvargadr/boxes/docker-windows/
-[docker-community-windows-server-box]: https://app.vagrantup.com/gusztavvargadr/boxes/docker-community-windows-server/
-[docker-community-windows-server-core-box]: https://app.vagrantup.com/gusztavvargadr/boxes/docker-community-windows-server-core/
+[Docker Windows Latest]: ./Docker-Windows-Latest
+[Docker Community on Windows Server]: ./Docker-Community-Windows-Server
+[Docker Community on Windows Server Core]: ./Docker-Community-Windows-Server-Core
