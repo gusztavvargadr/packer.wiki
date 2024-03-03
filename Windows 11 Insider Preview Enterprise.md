@@ -1,27 +1,20 @@
-See the description below for the details of the `Windows 11 Insider Preview Enterprise` image.
+See the description below for the details of the [Windows 11 Insider Preview Enterprise](https://app.vagrantup.com/gusztavvargadr/boxes/windows-11-insider-preview-enterprise) image.
 
 ## Overview
 
-[Vagrant box]  
-
-This image has the following configuration:
+This image has the following contents:
 
 - `Windows 11 Insider Preview Enterprise`
-- User `vagrant` with password `vagrant`
 - OpenSSH Server and WinRM
 - Windows Updates disabled
 - Maintenance tasks disabled
 - Windows Defender disabled
 - UAC disabled
 - Generalized with Sysprep
-- 2 vCPUs
-- 4 GB RAM
-
-[Vagrant box]: https://app.vagrantup.com/gusztavvargadr/boxes/windows-11-insider-preview-enterprise
 
 ### 2302.0.2402
 
-This version has the following configuration:
+This version has the following contents:
 
 - [OS Build 26040.1000](https://blogs.windows.com/windows-insider/2024/01/26/announcing-windows-11-insider-preview-build-26040-canary-channel/)
 - [Hyper-V Generation 2](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/plan/should-i-create-a-generation-1-or-2-virtual-machine-in-hyper-v)

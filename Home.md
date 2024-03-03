@@ -1,72 +1,37 @@
-[Overview] | [Usage] | [Contributing] | [Resources]  
-
-This wiki describes the details of the [Packer] templates and machine images provided by the related [repository].
-
-[Repository]: https://github.com/gusztavvargadr/packer
+This wiki describes the details of the [Packer] templates and machine images provided by the related [repository](https://github.com/gusztavvargadr/packer).
 
 ## Overview
 
-[Operating systems] | [Hosting] | [Development]  
-
 See the links below for the details of the available images.
-
-[Overview]: #overview
 
 ### Operating systems
 
-[Windows Server]  
-[Windows 11]  
-[Windows 10]  
+[Windows Server](./Windows-Server)  
+[Windows 11](./Windows-11)  
+[Windows 10](./Windows-10)  
 
-[Ubuntu Server]  
-[Ubuntu Desktop]  
-
-[Operating systems]: #operating-systems
-
-[Windows Server]: ./Windows-Server
-[Windows 11]: ./Windows-11
-[Windows 10]: ./Windows-10
-
-[Ubuntu Server]: ./Ubuntu-Server
-[Ubuntu Desktop]: ./Ubuntu-Desktop
+[Ubuntu Server](./Ubuntu-Server)  
+[Ubuntu Desktop](./Ubuntu-Desktop)  
 
 ### Hosting
 
-[Docker Windows]  
-[Docker Linux]  
+[Docker Windows](./Docker-Windows)  
+[Docker Linux](./Docker-Linux)  
 
-[IIS]  
+[IIS](./IIS)  
 
-[SQL Server]  
-
-[Hosting]: #hosting
-
-[Docker Windows]: ./Docker-Windows
-[Docker Linux]: ./Docker-Linux
-
-[IIS]: ./IIS
-
-[SQL Server]: ./SQL-Server
+[SQL Server](./SQL-Server)  
 
 ### Development
 
-[Visual Studio]  
+[Visual Studio](./Visual-Studio)  
 
-[Kitchen Windows]  
-[Kitchen Ubuntu]  
-
-[Development]: #development
-
-[Visual Studio]: ./Visual-Studio
-
-[Kitchen Windows]: ./Kitchen-Windows
-[Kitchen Ubuntu]: ./Kitchen-Ubuntu
+[Kitchen Windows](./Kitchen-Windows)  
+[Kitchen Ubuntu](./Kitchen-Ubuntu)  
 
 ## Usage
 
 See the steps below for the details of using the images.
-
-[Usage]: #usage
 
 <!--
 
@@ -82,8 +47,6 @@ workstations repo
 ## Contributing
 
 See the steps below for the details of building the images.
-
-[Contributing]: #contributing
 
 <!--
 getting started
@@ -313,8 +276,6 @@ The virtual machine images and [Vagrant] boxes are built for [Hyper-V], [Virtual
 -->
 
 ## Resources
-
-[Resources]: #resources
 
 - [Packer]
 - [Vagrant]
