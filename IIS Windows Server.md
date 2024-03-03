@@ -8,7 +8,7 @@ This image has the following contents:
 - IIS
 - .NET and .NET Framework
 
-### 2500.2102.2402
+### 2102.0.2402
 
 This version has the following contents:
 
