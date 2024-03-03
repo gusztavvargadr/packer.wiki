@@ -1,13 +1,5 @@
-[Sample usage][iis-sample-usage]
+See the links below for the details of the available [IIS](https://github.com/gusztavvargadr/packer/tree/master/samples/iis) images.
 
-- [IIS **Latest**][iis-latest-box]
-- [IIS on **Windows Server**][iis-windows-server-box]
-- [IIS on **Windows Server Core**][iis-windows-server-core-box]
-
-[IIS]: #iis
-
-[iis-sample-usage]: ./samples/iis/
-
-[iis-latest-box]: https://app.vagrantup.com/gusztavvargadr/boxes/iis/
-[iis-windows-server-box]: https://app.vagrantup.com/gusztavvargadr/boxes/iis-windows-server/
-[iis-windows-server-core-box]: https://app.vagrantup.com/gusztavvargadr/boxes/iis-windows-server-core/
+- [IIS Latest](./IIS-Latest)
+- [IIS on Windows Server](./IIS-Windows-Server)
+- [IIS on Windows Server Core](./IIS-Windows-Server-Core)

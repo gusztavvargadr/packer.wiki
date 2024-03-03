@@ -12,4 +12,4 @@ This image has the following contents:
 This version has the following contents:
 
 - [Windows Server 2022 Standard 2102.0.2402](./Windows-Server-2022-Standard#210202402)
-- [Docker Community 25.0.3)](https://docs.docker.com/engine/release-notes/25.0/#2503)
+- [Docker Community 25.0.3](https://docs.docker.com/engine/release-notes/25.0/#2503)
