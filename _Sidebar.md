@@ -6,7 +6,6 @@ Packer templates for creating Windows and Ubuntu images
   - [Contributing](./Home/#contributing)
   - [Resources](./Home/#resources)
 - [Samples](https://github.com/gusztavvargadr/packer/tree/master/samples)
-  - [Windows Server](./Windows-Server)
   - [Windows 11](./Windows-11)
   - [Windows 10](./Windows-10)
   - [Ubuntu Server](./Ubuntu-Server)
