@@ -9,6 +9,9 @@ This wiki serves as the primary source for tracking the Packer project's backlog
 - **[Must Do (Next 1-3)](Must-Do)** — High priority items for upcoming releases
 - **[Should Do (Planned)](Should-Do)** — Medium priority items in the roadmap
 - **[Nice to Have (Later)](Nice-to-Have)** — Lower priority, future enhancements
+
+### Other
+
 - **[Ideas](Ideas)** — Brainstorm, research, and exploratory concepts
 
 ## Workflow
